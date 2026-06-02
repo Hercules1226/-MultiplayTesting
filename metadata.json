@@ -1,0 +1,6 @@
+{
+  "name": "Multiplayer Lobby",
+  "description": "A real-time multiplayer 3rd-person lobby where players can interact and move around using WASD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
